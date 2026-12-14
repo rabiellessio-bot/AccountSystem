@@ -1,0 +1,14 @@
+name: AccountSystem
+version: 1.0.0
+main: it.accountsystem.AccountSystem
+api-version: '1.21'
+commands:
+  register:
+    description: Crea un account del server
+    usage: /register <password> <password>
+  login:
+    description: Accedi al tuo account del server
+    usage: /login <password>
+  logout:
+    description: Esci dal tuo account del server
+    usage: /logout
