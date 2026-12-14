@@ -17,8 +17,8 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: AccountSystem
-          path: target/AccountSystem-1.0.0.jar
+          path: target/AccountSystem-1.1.0.jar
       - name: Release
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release upload latest target/AccountSystem-1.0.0.jar --clobber || gh release create latest target/AccountSystem-1.0.0.jar --title AccountSystem --notes "Build automatica"
+        run: gh release upload latest target/AccountSystem-1.1.0.jar --clobber || gh release create latest target/AccountSystem-1.1.0.jar --title AccountSystem --notes "Build automatica"
